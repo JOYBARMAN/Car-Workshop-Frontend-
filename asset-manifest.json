@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Car-Workshop-Frontend-/static/css/main.4a524017.css",
+    "main.js": "/Car-Workshop-Frontend-/static/js/main.fab8e1fe.js",
+    "static/media/logo.png": "/Car-Workshop-Frontend-/static/media/logo.cb122344bb73f5636cc1.png",
+    "index.html": "/Car-Workshop-Frontend-/index.html",
+    "main.4a524017.css.map": "/Car-Workshop-Frontend-/static/css/main.4a524017.css.map",
+    "main.fab8e1fe.js.map": "/Car-Workshop-Frontend-/static/js/main.fab8e1fe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4a524017.css",
+    "static/js/main.fab8e1fe.js"
+  ]
+}
